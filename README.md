@@ -4,7 +4,7 @@ Power BI developer, PL-300 certified. I build reports that show what to do next,
 
 ## Portfolio
 
-Click a report to open its project page. Contoso and Electronics Inventory are concept projects on synthetic data.
+Click a report to open its project page. 
 
 <table>
 <tr>

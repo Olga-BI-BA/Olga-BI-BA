@@ -8,45 +8,45 @@ Click a report to open its project page. Contoso and Electronics Inventory are c
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/inventory-analytics-arrow-electronics"><img src="images/inventory.jpg" alt="Electronics Inventory: What to Order, Watch and Clear" width="100%"></a>
+<td width="440" valign="top">
+<a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/inventory-analytics-arrow-electronics"><img src="images/inventory.jpg" alt="Electronics Inventory: What to Order, Watch and Clear" width="420"></a>
 <br><b><a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/inventory-analytics-arrow-electronics">Electronics Inventory: What to Order, Watch and Clear</a></b>
 <br>$5.09bn sits in stock, yet 46 items are out of stock. A daily action list for 805 SKUs.
-<br>[▶ Interactive report](https://app.powerbi.com/view?r=eyJrIjoiNDRlNTY1MDctYzU1MS00YTZkLWJhZTgtMGEwOTdmOWJlMDc4IiwidCI6ImZkYzVhNWIwLTYzM2QtNDQ2Ny05N2Q4LTE0ZjBlMzE4NDkwMCJ9) · [Project details](https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/inventory-analytics-arrow-electronics)
+<br><a href="https://app.powerbi.com/view?r=eyJrIjoiNDRlNTY1MDctYzU1MS00YTZkLWJhZTgtMGEwOTdmOWJlMDc4IiwidCI6ImZkYzVhNWIwLTYzM2QtNDQ2Ny05N2Q4LTE0ZjBlMzE4NDkwMCJ9">▶ Interactive report</a> · <a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/inventory-analytics-arrow-electronics">Project details</a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/contoso-sales"><img src="images/contoso.jpg" alt="Contoso Sales Performance" width="100%"></a>
+<td width="440" valign="top">
+<a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/contoso-sales"><img src="images/contoso.jpg" alt="Contoso Sales Performance" width="420"></a>
 <br><b><a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/contoso-sales">Contoso Sales Performance</a></b>
 <br>Why global revenue fell 9.05%, what to do with the product range, and a discount scenario simulator.
-<br>[Project details](https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/contoso-sales)
+<br><a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/contoso-sales">Project details</a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/maison-dor-investment-plan"><img src="images/maison.jpg" alt="Maison d'Or: Hotel Investment Plan" width="100%"></a>
+<td width="440" valign="top">
+<a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/maison-dor-investment-plan"><img src="images/maison.jpg" alt="Maison d'Or: Hotel Investment Plan" width="420"></a>
 <br><b><a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/maison-dor-investment-plan">Maison d'Or: Hotel Investment Plan</a></b>
 <br>Why profit fell at the most profitable hotel brand, and a $155.6M plan that pays back in 2035.
-<br>[▶ Interactive report](https://olga-bi-ba.github.io/Power-BI-portfolio/projects/maison-dor-investment-plan/) · [Project details](https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/maison-dor-investment-plan)
+<br><a href="https://olga-bi-ba.github.io/Power-BI-portfolio/projects/maison-dor-investment-plan/">▶ Interactive report</a> · <a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/maison-dor-investment-plan">Project details</a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/sunrise-coffee-performance"><img src="images/sunrise.jpg" alt="Sunrise Coffee Performance Review" width="100%"></a>
+<td width="440" valign="top">
+<a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/sunrise-coffee-performance"><img src="images/sunrise.jpg" alt="Sunrise Coffee Performance Review" width="420"></a>
 <br><b><a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/sunrise-coffee-performance">Sunrise Coffee Performance Review</a></b>
 <br>Where profit leaks across 60 coffee stores, and a costed 2025 plan worth about £1.76M a year.
-<br>[Project details](https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/sunrise-coffee-performance)
+<br><a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/sunrise-coffee-performance">Project details</a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/workforce-analytics"><img src="images/workforce.jpg" alt="Workforce Analytics (HR)" width="100%"></a>
+<td width="440" valign="top">
+<a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/workforce-analytics"><img src="images/workforce.jpg" alt="Workforce Analytics (HR)" width="420"></a>
 <br><b><a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/workforce-analytics">Workforce Analytics (HR)</a></b>
 <br>Whether a team is on schedule today, with every deviation explained down to the person and the day.
-<br>[▶ Interactive report](https://olga-bi-ba.github.io/Power-BI-portfolio/projects/workforce-analytics/report.html) · [Project details](https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/workforce-analytics)
+<br><a href="https://olga-bi-ba.github.io/Power-BI-portfolio/projects/workforce-analytics/report.html">▶ Interactive report</a> · <a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/workforce-analytics">Project details</a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/ceo-daily-overview-mobile"><img src="images/mobile.jpg" alt="CEO Daily Overview (mobile)" width="100%"></a>
+<td width="440" valign="top">
+<a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/ceo-daily-overview-mobile"><img src="images/mobile.jpg" alt="CEO Daily Overview (mobile)" width="420"></a>
 <br><b><a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/ceo-daily-overview-mobile">CEO Daily Overview (mobile)</a></b>
 <br>A one-minute morning briefing for a CEO on the phone: day, week, month and year against last year.
-<br>[▶ Interactive report](https://olga-bi-ba.github.io/Power-BI-portfolio/projects/ceo-daily-overview-mobile/) · [Project details](https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/ceo-daily-overview-mobile)
+<br><a href="https://olga-bi-ba.github.io/Power-BI-portfolio/projects/ceo-daily-overview-mobile/">▶ Interactive report</a> · <a href="https://github.com/Olga-BI-BA/Power-BI-portfolio/tree/main/projects/ceo-daily-overview-mobile">Project details</a>
 </td>
 </tr>
 </table>
